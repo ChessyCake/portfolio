@@ -5,6 +5,7 @@ import { FaGithub } from "react-icons/fa";
 
 import { IoMdMail } from "react-icons/io";
 import { LuMapPin } from "react-icons/lu";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -24,12 +25,13 @@ export default function Hero() {
 
             <p className="mb-4">Passionate about building scalable web applications and solving real-world problems. I love turning ideas into impactful digital experiences.</p>
 
-            <div className="flex flex-col sm:flex-row gap-3">
-                <button className="bg-black text-white p-2 rounded-lg flex justify-center items-center gap-2 px-4 text-sm cursor-pointer"><FaFileLines />View Resume</button>
-                <button className="border text-black p-2 rounded-lg flex justify-center items-center gap-2 px-4 cursor-pointer"><FaGithub />Visit Github</button>
+            <div className="flex flex-col sm:flex-row gap-3 items-center">
+                <Link href="/resume.pdf" target="_blank"><button className="bg-black text-white p-2 rounded-lg flex justify-center items-center gap-2 px-4 text-sm cursor-pointer"><FaFileLines />View Resume</button></Link>
+                
+                <Link href="https://github.com/chessyCake" target="_blank"><button className="border text-black rounded-lg flex justify-center py-2 items-center gap-2 px-4 cursor-pointer hover:bg-black hover:text-white transition-all duration-300"><FaGithub />Visit Github</button></Link>
             </div>
             <div className="flex flex-col md:flex-row gap-2 md:gap-4">
-                <p className="flex justify-center items-center gap-2 md:pr-4 my-4 md:border-r md:border-black"><IoMdMail />harshhraj2468@gmail.com</p>
+                <Link href="mailto:harshhraj2468@gmail.com" target="_blank"><p className="flex justify-center items-center gap-2 md:pr-4 my-4 md:border-r md:border-black"><IoMdMail />harshhraj2468@gmail.com</p></Link>
                 <p className="flex justify-center items-center gap-2">
                     <LuMapPin /> Ranchi, Jharkhand, india
                 </p>

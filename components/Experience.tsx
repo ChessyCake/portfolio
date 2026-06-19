@@ -4,6 +4,7 @@ import imdone from "@/assets/meme.webp";
 
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { useState } from "react";
+import Link from "next/link";
 
 
 export default function Experience() {
@@ -120,9 +121,12 @@ export default function Experience() {
                 rounded-lg
                 hover:bg-indigo-600 
                 transition-all
+                cursor-pointer
               "
             >
+              <Link href="/connect">
               Hire Me :)
+              </Link>
             </button>
           </div>
 

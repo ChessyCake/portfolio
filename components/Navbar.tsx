@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link";
 import { useState } from "react";
 import { CiMenuBurger } from "react-icons/ci";
 import { RxCross1 } from "react-icons/rx";
@@ -12,6 +13,7 @@ export default function Navbar() {
   return (
     <nav className="flex justify-between items-center px-4 md:px-10 py-4">
       
+      <Link href="/">
       <div className="font-signature relative">
             <h1 className="text-2xl md:text-3xl font-bold ">Harsh Raj Minj</h1>
             <svg
@@ -45,26 +47,27 @@ export default function Navbar() {
   />
 </svg>
       </div>
+      </Link>
 
 
   
       <div className="hidden gap-8 font-medium md:flex flex-row">
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer">About</button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer">Projects</button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer">Blog</button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer">Resume</button>
-          <button className="p-2 bg-[#212121] text-white rounded-lg cursor-pointer hover:bg-indigo-600 transition-all duration-300">Lets Connect</button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/about">About</Link></button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/projects">Projects</Link></button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/blog">Blog</Link></button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/resume.pdf" target="_blank">Resume</Link></button>
+          <button className="p-2 bg-[#212121] text-white rounded-lg cursor-pointer hover:bg-indigo-600 transition-all duration-300"><Link href="/connect">Lets Connect</Link></button>
       </div>
 
          <div className="md:hidden flex flex-col items-end transition-transform" onClick={()=> setMobile(!mobile)}>
           { !mobile ? <CiMenuBurger size={25} />: <div className="bg-black p-2 rounded-full"><RxCross1 color="white" /></div>}
 
         {mobile && <div className="flex flex-col items-end gap-4 font-medium md:hidden py-4">
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b">About</button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b">Projects</button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b">Blog</button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b">Resume</button>
-          <button className="px-2 py-1 bg-[#212121] text-white rounded-lg cursor-pointer hover:bg-indigo-600 transition-all duration-300">Lets Connect</button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/about">About</Link></button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/projects">Projects</Link></button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/blog">Blog</Link></button>
+          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/resume.pdf" target="_blank">Resume</Link></button>
+          <button className="px-2 py-1 bg-[#212121] text-white rounded-lg cursor-pointer hover:bg-indigo-600 transition-all duration-300"><Link href="/connect">Lets Connect</Link></button>
         </div>}
 
         </div>

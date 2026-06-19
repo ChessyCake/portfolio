@@ -30,25 +30,27 @@ export default function Footer() {
 
         <div className="flex items-center gap-4">
           <a
-            href="mailto:your@email.com"
+            href="mailto:harshhraj2468@gmail.com"
             className="
             p-2
             rounded-full
             hover:bg-indigo-100
             transition-all
             "
+            target="_blank"
           >
             <IoMdMail size={20} />
           </a>
 
           <a
-            href="#"
+            href="https://www.linkedin.com/in/harsh-raj-minj-630351380"
             className="
             p-2
             rounded-full
             hover:bg-indigo-100
             transition-all
             "
+            target="_blank"
           >
             <FaLinkedin size={20} />
           </a>
@@ -61,18 +63,20 @@ export default function Footer() {
             hover:bg-indigo-100
             transition-all
             "
+            
           >
             <FaSquareXTwitter size={20} />
           </a>
 
           <a
-            href="#"
+            href="https://www.instagram.com/harshraj.hrm?igsh=MXJ1bGViNmY2ZTVhNA=="
             className="
             p-2
             rounded-full
             hover:bg-indigo-100
             transition-all
             "
+            target="_blank"
           >
             <FaInstagram size={20} />
           </a>

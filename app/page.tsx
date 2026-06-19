@@ -4,6 +4,7 @@ import FeaturedProject from "@/components/FeaturedProject";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import Stats from "@/components/Stats";
+import Link from "next/link";
 import { FaArrowRightLong } from "react-icons/fa6";
 
 import { MdAlternateEmail } from "react-icons/md";
@@ -11,10 +12,6 @@ import { MdAlternateEmail } from "react-icons/md";
 export default function Home() {
   return (
       <div className="px-4 md:px-8 py-4">
-        <div>
-          <Navbar />
-        </div>
-
         <div className="mt-8 md:mt-12">
           <Hero />
           <AboutAndSkills />
@@ -67,7 +64,7 @@ export default function Home() {
       </p>
     </div>
   </div>
-
+  <Link href="/connect">
   <button
     className="
     bg-black
@@ -81,12 +78,16 @@ export default function Home() {
     duration-300
     whitespace-nowrap
     flex
+    flex-row
     items-center
     gap-2
+    cursor-pointer
     "
   >
+  
     Contact Me <FaArrowRightLong />
   </button>
+    </Link>
 </div>
 
         </div>
