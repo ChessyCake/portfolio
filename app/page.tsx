@@ -2,7 +2,6 @@ import AboutAndSkills from "@/components/AboutAndSkills";
 import Experience from "@/components/Experience";
 import FeaturedProject from "@/components/FeaturedProject";
 import Hero from "@/components/Hero";
-import Navbar from "@/components/Navbar";
 import Stats from "@/components/Stats";
 import Link from "next/link";
 import { FaArrowRightLong } from "react-icons/fa6";
@@ -24,8 +23,10 @@ export default function Home() {
   mt-10
   w-full
   rounded-2xl
-  bg-indigo-100
-  border border-indigo-200
+  bg-[#130F20]
+  border border-[#29213A]
+  hover:border-[#6D4BC3]
+  transition-colors
   p-6
   md:p-8
   flex
@@ -39,7 +40,7 @@ export default function Home() {
   <div className="flex items-start gap-4">
     <div
       className="
-      bg-indigo-500
+      bg-[#7C3AED]
       rounded-full
       p-4
       flex
@@ -48,17 +49,17 @@ export default function Home() {
       "
     >
       <MdAlternateEmail
-        color="white"
+        color="#F5F3FF"
         size={28}
       />
     </div>
 
     <div>
-      <h2 className="text-xl font-semibold">
+      <h2 className="text-xl font-semibold text-[#F5F3FF]">
         Let&apos;s Work Together
       </h2>
 
-      <p className="text-black/70 mt-1 max-w-xl">
+      <p className="text-[#A1A1AA] mt-1 max-w-xl">
         Have a project in mind? I&apos;m always open to discussing
         new opportunities, collaborations and interesting ideas.
       </p>
@@ -67,13 +68,13 @@ export default function Home() {
   <Link href="/connect">
   <button
     className="
-    bg-black
-    text-white
+    bg-[#7C3AED]
+    text-[#F5F3FF]
     px-5
     py-3
     rounded-xl
     font-medium
-    hover:bg-indigo-600
+    hover:bg-[#8B5CF6]
     transition-all
     duration-300
     whitespace-nowrap

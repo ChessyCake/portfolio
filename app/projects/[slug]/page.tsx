@@ -91,47 +91,47 @@ export default async function ProjectPage({
   }
 
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen bg-transparent">
       <article className="max-w-4xl mx-auto px-6 py-24">
-        <div className="w-16 h-[2px] bg-[#5B5AE6] mb-8" />
+        <div className="w-16 h-[2px] bg-[#8B5CF6] mb-8" />
 
-        <p className="text-[#5B5AE6] font-medium">
+        <p className="text-[#A78BFA] font-medium">
           Project Case Study • {project.year}
         </p>
 
-        <h1 className="mt-6 text-5xl md:text-7xl font-bold tracking-tight">
+        <h1 className="mt-6 text-5xl md:text-7xl font-bold tracking-tight text-[#F5F3FF]">
           {project.title}
         </h1>
 
-        <p className="mt-8 text-xl text-neutral-600 leading-relaxed">
+        <p className="mt-8 text-xl text-[#A1A1AA] leading-relaxed">
           {project.description}
         </p>
 
 
         <section className="mt-20">
-          <h2 className="text-3xl font-bold mb-6">
+          <h2 className="text-3xl font-bold mb-6 text-[#F5F3FF]">
             Problem
           </h2>
 
-          <p className="text-neutral-700 leading-8">
+          <p className="text-[#A1A1AA] leading-8">
             {project.problem}
           </p>
         </section>
 
     
         <section className="mt-16">
-          <h2 className="text-3xl font-bold mb-6">
+          <h2 className="text-3xl font-bold mb-6 text-[#F5F3FF]">
             Solution
           </h2>
 
-          <p className="text-neutral-700 leading-8">
+          <p className="text-[#A1A1AA] leading-8">
             {project.solution}
           </p>
         </section>
 
 
         <section className="mt-16">
-          <h2 className="text-3xl font-bold mb-6">
+          <h2 className="text-3xl font-bold mb-6 text-[#F5F3FF]">
             Tech Stack
           </h2>
 
@@ -139,7 +139,7 @@ export default async function ProjectPage({
             {project.stack.map((tech) => (
               <span
                 key={tech}
-                className="px-4 py-2 border rounded-full"
+                className="px-4 py-2 border border-[#29213A] bg-[#1A142B] text-[#DDD6FE] rounded-full"
               >
                 {tech}
               </span>
@@ -149,7 +149,7 @@ export default async function ProjectPage({
 
 
         <section className="mt-16">
-          <h2 className="text-3xl font-bold mb-6">
+          <h2 className="text-3xl font-bold mb-6 text-[#F5F3FF]">
             What I Learned
           </h2>
 
@@ -157,7 +157,7 @@ export default async function ProjectPage({
             {project.learnings.map((item) => (
               <li
                 key={item}
-                className="text-neutral-700"
+                className="text-[#A1A1AA]"
               >
                 • {item}
               </li>
@@ -165,10 +165,10 @@ export default async function ProjectPage({
           </ul>
         </section>
 
-        <div className="mt-24 pt-10 border-t">
+        <div className="mt-24 pt-10 border-t border-[#241B35]">
           <Link
             href="/projects"
-            className="text-[#5B5AE6] font-medium"
+            className="text-[#A78BFA] hover:text-[#C4B5FD] font-medium transition-colors"
           >
             ← Back to Projects
           </Link>

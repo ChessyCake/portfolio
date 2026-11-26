@@ -11,7 +11,7 @@ export default function Navbar() {
   const[mobile, setMobile] = useState(false)
 
   return (
-    <nav className="flex justify-between items-center px-4 md:px-10 py-4">
+    <nav className="flex justify-between items-center px-4 md:px-10 py-4 bg-[#0B0815] border-b border-[#29213A] text-[#F5F3FF]">
       
       <Link href="/">
       <div className="font-signature relative">
@@ -27,7 +27,7 @@ export default function Navbar() {
     d="M5 25
        C40 15, 70 35, 110 25
        C140 18, 170 20, 200 25"
-    stroke="#5B5CE2"
+    stroke="#8B5CF6"
     strokeWidth="2.5"
     fill="none"
     strokeLinecap="round"
@@ -43,7 +43,7 @@ export default function Navbar() {
        L203 19
        L208 17
        Z"
-    fill="#5B5CE2"
+    fill="#8B5CF6"
   />
 </svg>
       </div>
@@ -52,22 +52,22 @@ export default function Navbar() {
 
   
       <div className="hidden gap-8 font-medium md:flex flex-row">
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/about">About</Link></button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/projects">Projects</Link></button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/blog">Blog</Link></button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer"><Link href="/resume.pdf" target="_blank">Resume</Link></button>
-          <button className="p-2 bg-[#212121] text-white rounded-lg cursor-pointer hover:bg-indigo-600 transition-all duration-300"><Link href="/connect">Lets Connect</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer transition-colors"><Link href="/about">About</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer transition-colors"><Link href="/projects">Projects</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer transition-colors"><Link href="/blog">Blog</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer transition-colors"><Link href="/resume.pdf" target="_blank">Resume</Link></button>
+          <button className="p-2 bg-transparent border border-[#8B5CF6] text-[#F5F3FF] rounded-lg cursor-pointer hover:bg-[#7C3AED] transition-all duration-300"><Link href="/connect">Lets Connect</Link></button>
       </div>
 
          <div className="md:hidden flex flex-col items-end transition-transform" onClick={()=> setMobile(!mobile)}>
-          { !mobile ? <CiMenuBurger size={25} />: <div className="bg-black p-2 rounded-full"><RxCross1 color="white" /></div>}
+          { !mobile ? <CiMenuBurger size={25} className="text-[#F5F3FF]" />: <div className="bg-[#130F20] border border-[#29213A] p-2 rounded-full"><RxCross1 color="#F5F3FF" /></div>}
 
         {mobile && <div className="flex flex-col items-end gap-4 font-medium md:hidden py-4">
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/about">About</Link></button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/projects">Projects</Link></button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/blog">Blog</Link></button>
-          <button className="hover:border-b-2 hover:border-b-indigo-600 cursor-pointer border-b"><Link href="/resume.pdf" target="_blank">Resume</Link></button>
-          <button className="px-2 py-1 bg-[#212121] text-white rounded-lg cursor-pointer hover:bg-indigo-600 transition-all duration-300"><Link href="/connect">Lets Connect</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer border-b border-[#241B35]"><Link href="/about">About</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer border-b border-[#241B35]"><Link href="/projects">Projects</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer border-b border-[#241B35]"><Link href="/blog">Blog</Link></button>
+          <button className="hover:text-[#C4B5FD] hover:border-b-2 hover:border-b-[#C4B5FD] cursor-pointer border-b border-[#241B35]"><Link href="/resume.pdf" target="_blank">Resume</Link></button>
+          <button className="px-2 py-1 bg-transparent border border-[#8B5CF6] text-[#F5F3FF] rounded-lg cursor-pointer hover:bg-[#7C3AED] transition-all duration-300"><Link href="/connect">Lets Connect</Link></button>
         </div>}
 
         </div>

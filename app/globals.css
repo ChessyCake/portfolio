@@ -3,8 +3,25 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #080611;
+  --surface: #0D0A18;
+  --surface-card: #130F20;
+  --surface-raised: #1A142B;
+
+  --primary: #8B5CF6;
+  --primary-hover: #A78BFA;
+  --secondary: #7C3AED;
+  --accent: #C4B5FD;
+
+  --foreground: #F5F3FF;
+  --muted: #A1A1AA;
+
+  --border: #29213A;
+  --border-hover: #6D4BC3;
+}
+
+html {
+  background-color: #080611;
 }
 
 .font-signature{
@@ -15,4 +32,94 @@
 
 body{
   font-family: "Inter", sans-serif;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(124, 58, 237, 0.13),
+      transparent 55%
+    ),
+    #080611;
+  color: var(--foreground);
+}
+
+::selection {
+  background-color: rgba(124, 58, 237, 0.35);
+  color: #F5F3FF;
+}
+
+.mdx-prose {
+  color: #A1A1AA;
+  line-height: 1.85;
+}
+
+.mdx-prose h1,
+.mdx-prose h2,
+.mdx-prose h3,
+.mdx-prose h4 {
+  color: #F5F3FF;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.mdx-prose h2 {
+  font-size: 1.875rem;
+  margin-top: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.mdx-prose h3 {
+  font-size: 1.5rem;
+  margin-top: 3rem;
+}
+
+.mdx-prose p {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.mdx-prose ul,
+.mdx-prose ol {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.mdx-prose ul {
+  list-style-type: disc;
+}
+
+.mdx-prose li {
+  margin-top: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.mdx-prose li::marker {
+  color: #A78BFA;
+}
+
+.mdx-prose strong {
+  color: #F5F3FF;
+}
+
+.mdx-prose a {
+  color: #A78BFA;
+  text-decoration: none;
+}
+
+.mdx-prose a:hover {
+  color: #C4B5FD;
+  text-decoration: underline;
+}
+
+.mdx-prose blockquote {
+  border-left: 4px solid #8B5CF6;
+  padding-left: 1rem;
+  color: #C4B5FD;
+}
+
+.mdx-prose code {
+  color: #C4B5FD;
+  background-color: #1A142B;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
 }

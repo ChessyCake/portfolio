@@ -12,23 +12,23 @@ export default async function BlogPost({
   const post = getPostBySlug(slug);
 
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen bg-transparent">
       <article className="max-w-4xl mx-auto px-6 py-24">
      
         <div className="mb-20">
-          <div className="w-16 h-[2px] bg-[#5B5AE6] mb-8" />
+          <div className="w-16 h-[2px] bg-[#8B5CF6] mb-8" />
 
-          <div className="flex items-center gap-3 text-sm text-neutral-500">
-            <span>Engineering Journal</span>
+          <div className="flex items-center gap-3 text-sm text-[#71717A]">
+            <span className="text-[#A78BFA]">Engineering Journal</span>
             <span>•</span>
             <span>{post.frontmatter.date}</span>
           </div>
 
-          <h1 className="mt-6 text-5xl md:text-7xl font-bold tracking-tight leading-none">
+          <h1 className="mt-6 text-5xl md:text-7xl font-bold tracking-tight leading-none text-[#F5F3FF]">
             {post.frontmatter.title}
           </h1>
 
-          <p className="mt-8 text-xl md:text-2xl text-neutral-600 leading-relaxed max-w-3xl">
+          <p className="mt-8 text-xl md:text-2xl text-[#A1A1AA] leading-relaxed max-w-3xl">
             {post.frontmatter.description}
           </p>
         </div>
@@ -36,6 +36,7 @@ export default async function BlogPost({
      
         <div
           className="
+            mdx-prose
             prose
             prose-lg
             max-w-none
@@ -50,20 +51,20 @@ export default async function BlogPost({
             prose-h3:text-2xl
             prose-h3:mt-12
 
-            prose-p:text-neutral-700
+            prose-p:text-[#A1A1AA]
             prose-p:leading-8
 
-            prose-li:text-neutral-700
+            prose-li:text-[#A1A1AA]
 
-            prose-strong:text-black
+            prose-strong:text-[#F5F3FF]
 
             prose-blockquote:border-l-4
-            prose-blockquote:border-[#5B5AE6]
-            prose-blockquote:text-neutral-700
+            prose-blockquote:border-[#8B5CF6]
+            prose-blockquote:text-[#C4B5FD]
 
-            prose-code:text-[#5B5AE6]
+            prose-code:text-[#C4B5FD]
 
-            prose-a:text-[#5B5AE6]
+            prose-a:text-[#A78BFA]
             prose-a:no-underline
             hover:prose-a:underline
           "
@@ -72,10 +73,10 @@ export default async function BlogPost({
         </div>
 
     
-        <div className="mt-24 pt-10 border-t">
+        <div className="mt-24 pt-10 border-t border-[#241B35]">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 text-[#5B5AE6] font-medium hover:gap-3 transition-all"
+            className="inline-flex items-center gap-2 text-[#A78BFA] hover:text-[#C4B5FD] font-medium hover:gap-3 transition-all"
           >
             ← Back to Journal
           </Link>

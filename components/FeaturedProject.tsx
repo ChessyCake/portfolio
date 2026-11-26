@@ -8,14 +8,14 @@ import { FaGolang } from "react-icons/fa6";
 
 export default function FeaturedProject() {
   return (
-    <div className="border-b border-b-black/20 rounded-xl overflow-hidden bg-white">
-                <h1 className="text-lg font-semibold text-indigo-600 px-2 md:px-10 md:py-5 mt-4 flex flex-col">
+    <div className="border border-[#29213A] hover:border-[#6D4BC3] transition-colors rounded-xl overflow-hidden bg-[#130F20]">
+                <h1 className="text-lg font-semibold text-[#F5F3FF] px-2 md:px-10 md:py-5 mt-4 flex flex-col">
                   Featured Projects
-                  <span className="w-[100px] border"></span>
+                  <span className="w-[100px] border border-[#8B5CF6]"></span>
                 </h1>
       <div className="grid md:grid-cols-[320px_1fr]">
       
-        <div className="border-b md:border-b-0 md:border-r border-black/20 p-6">
+        <div className="border-b md:border-b-0 md:border-r border-[#241B35] p-6">
           <div className="flex items-center gap-3 mb-4">
             <h2 className="text-3xl font-semibold">
              
@@ -23,7 +23,7 @@ export default function FeaturedProject() {
           </div>
 
           <div className="group mb-5">
-            <div className="overflow-hidden rounded-xl border border-black/10">
+            <div className="overflow-hidden rounded-xl border border-[#29213A]">
               <Image
                 src={codeforecesradar}
                 alt="a codeforces activity tracker app"
@@ -41,18 +41,18 @@ export default function FeaturedProject() {
           </div>
 
           <div className="flex flex-wrap gap-2 mb-5">
-            <span className="border rounded-full px-3 py-1 text-sm flex items-center gap-2">
-              <RiNextjsFill size={24} />
+            <span className="border border-[#29213A] bg-[#1A142B] text-[#DDD6FE] rounded-full px-3 py-1 text-sm flex items-center gap-2">
+              <RiNextjsFill size={24} className="text-[#A78BFA]" />
               Next.js
             </span>
 
-            <span className="border rounded-full px-3 py-1 text-sm flex items-center gap-2">
-              <BiLogoPostgresql size={24} />
+            <span className="border border-[#29213A] bg-[#1A142B] text-[#DDD6FE] rounded-full px-3 py-1 text-sm flex items-center gap-2">
+              <BiLogoPostgresql size={24} className="text-[#A78BFA]" />
               PostgreSQL
             </span>
 
-            <span className="border rounded-full px-3 py-1 text-sm flex items-center gap-2">
-              <FaGolang size={24} />
+            <span className="border border-[#29213A] bg-[#1A142B] text-[#DDD6FE] rounded-full px-3 py-1 text-sm flex items-center gap-2">
+              <FaGolang size={24} className="text-[#A78BFA]" />
               Golang
             </span>
           </div>
@@ -62,7 +62,8 @@ export default function FeaturedProject() {
               href="#"
               className="
                 flex items-center gap-2
-                text-indigo-600
+                text-[#A78BFA]
+                hover:text-[#C4B5FD]
                 hover:underline
               "
             >
@@ -74,7 +75,8 @@ export default function FeaturedProject() {
               href="#"
               className="
                 flex items-center gap-2
-                text-indigo-600
+                text-[#A78BFA]
+                hover:text-[#C4B5FD]
                 hover:underline
               "
             >
@@ -86,19 +88,19 @@ export default function FeaturedProject() {
       
       
         <div className="p-6 md:p-8">
-          <h3 className="text-xl font-semibold">
+          <h3 className="text-xl font-semibold text-[#F5F3FF]">
             Codeforces live
           </h3>
-          <p className="text-black/80">
+          <p className="text-[#A1A1AA]">
            A platform built out to track the realtime submission telementry all over the world and filter out and show the submissions made in past 24 hours where you can filter out the data according to your country, city and organization
           </p>
 
-          <div className="my-2 font-semibold text-indigo-700">
+          <div className="my-2 font-semibold text-[#C4B5FD]">
             <h4 className="font-medium mb-2 flex flex-col">
               Highlights:
-              <span className="w-[50px] border"></span>
+              <span className="w-[50px] border border-[#8B5CF6]"></span>
             </h4>
-            <ul className="text-black/70 list-none">
+            <ul className="text-[#A1A1AA] list-none">
 
     <li>Uses golang concurrency to map out the data coming from codeforces api</li>
     <li>Uses Postgres relationDB to to query data fast</li>

@@ -7,7 +7,7 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="mt-12 border-t border-black/10 py-6 px-4">
+    <footer className="mt-12 border-t border-[#241B35] bg-[#0D0A18] py-6 px-4">
       <div
         className="
         flex
@@ -19,22 +19,23 @@ export default function Footer() {
         "
       >
         <div className="text-center md:text-left">
-          <p className="text-sm text-black/60">
+          <p className="text-sm text-[#A1A1AA]">
             © {new Date().getFullYear()} Harsh Raj Minj
           </p>
 
-          <p className="text-xs text-black/40 mt-1">
+          <p className="text-xs text-[#71717A] mt-1">
             Built with Next.js & TypeScript
           </p>
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-4 text-[#F5F3FF]">
           <a
             href="mailto:harshhraj2468@gmail.com"
             className="
             p-2
             rounded-full
-            hover:bg-indigo-100
+            hover:bg-[#1A142B]
+            hover:text-[#C4B5FD]
             transition-all
             "
             target="_blank"
@@ -47,7 +48,8 @@ export default function Footer() {
             className="
             p-2
             rounded-full
-            hover:bg-indigo-100
+            hover:bg-[#1A142B]
+            hover:text-[#C4B5FD]
             transition-all
             "
             target="_blank"
@@ -60,7 +62,8 @@ export default function Footer() {
             className="
             p-2
             rounded-full
-            hover:bg-indigo-100
+            hover:bg-[#1A142B]
+            hover:text-[#C4B5FD]
             transition-all
             "
             
@@ -73,7 +76,8 @@ export default function Footer() {
             className="
             p-2
             rounded-full
-            hover:bg-indigo-100
+            hover:bg-[#1A142B]
+            hover:text-[#C4B5FD]
             transition-all
             "
             target="_blank"
